@@ -3191,7 +3191,7 @@ export interface RealtimeSession {
    * detection accuracy (reducing false positives) and model performance by improving
    * perception of the input audio.
    */
-  input_audio_noise_reduction?: RealtimeSession.InputAudioNoiseReduction;
+  input_audio_noise_reduction?: RealtimeSession.InputAudioNoiseReduction | null;
 
   /**
    * Configuration for input audio transcription, defaults to off and can be set to
@@ -5738,7 +5738,7 @@ export namespace TranscriptionSessionUpdate {
      * detection accuracy (reducing false positives) and model performance by improving
      * perception of the input audio.
      */
-    input_audio_noise_reduction?: Session.InputAudioNoiseReduction;
+    input_audio_noise_reduction?: Session.InputAudioNoiseReduction | null;
 
     /**
      * Configuration for input audio transcription. The client can optionally set the
